@@ -1,25 +1,24 @@
-import logo from './logo.svg';
 import './App.css';
+import Button from './component/Button';
+import Form from './component/UI/Form';
+import Card from './component/UI/Card';
+import Counter from './component/UI/Counter';
+import List from './component/UI/List';
 
-function App() {
+
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>Jerome</h1>
+      <Counter />
+      <Button />
+      <Form />
+      <List />
+      <Card
+        name="Jerome" 
+        description="an aspiring web developer" 
+      />
     </div>
   );
 }
 
-export default App;
